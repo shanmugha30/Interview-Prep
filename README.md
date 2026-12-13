@@ -1,4 +1,3 @@
-# Interview-Prep
 
 # Interview Preparation Platform
 A full-stack platform for organizing interview topics, questions, answers, and study notes.
